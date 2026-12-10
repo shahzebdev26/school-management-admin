@@ -21,4 +21,8 @@ Thumbs.db
 !.vscode/extensions.json
 
 .vercel
-config.bat
+
+# local secrets
+.env
+.env.*
+!.env.example
